@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "field-capture-sequence-wrap"
+version = "0.1.0a1"
+description = "FR: Repérer les sauts de séquence au passage du modulo | EN: Find sequence gaps across a modulo boundary | ES: Detectar saltos de secuencia al cruzar el módulo"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+field-capture-sequence-wrap = "field_capture_sequence_wrap.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["field_capture_sequence_wrap*"]
